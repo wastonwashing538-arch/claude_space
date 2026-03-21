@@ -10,7 +10,8 @@
       "Bash(export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\")",
       "Bash(/opt/homebrew/bin/brew install:*)",
       "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
-      "Bash(printf \"No\\\\nNo\\\\n\")"
+      "Bash(printf \"No\\\\nNo\\\\n\")",
+      "Bash(npm install:*)"
     ]
   }
 }
